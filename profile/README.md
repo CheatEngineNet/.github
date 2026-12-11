@@ -4,6 +4,8 @@
 
 # C#eatEngine
 
+**[Current CheatEngineNet documentation](https://cheatenginenet.github.io/docs/)**
+
 ### Extend the engine. Make it yours.
 
 C# plugins, .NET tooling, and AI automation for Cheat Engine.
