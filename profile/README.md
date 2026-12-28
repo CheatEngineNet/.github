@@ -4,7 +4,7 @@
 
 # C#eatEngine
 
-**[Current CheatEngineNet documentation](https://cheatenginenet.github.io/docs/)**
+**[Current CheatEngineNet documentation](https://cheatenginenet.github.io/docs/)** &nbsp; · &nbsp; [Join the Discord](https://discord.gg/2xRrEEW7H)
 
 ### Extend the engine. Make it yours.
 
