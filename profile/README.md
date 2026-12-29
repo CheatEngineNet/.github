@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CheatEngineNet/.github/main/profile/assets/CheatEngineNet-Discord-Banner.png" alt="C#eatEngine gear logo against a dark blue, illuminated metal background" width="960" />
+<img src="https://raw.githubusercontent.com/CheatEngineNet/.github/main/profile/assets/CheatEngineNet-GitHub-Banner.png" alt="C#eatEngine beside a blue mountain skyline, with memory address 0x0040 marked on the ridge" width="960" />
 
 # C#eatEngine
 
